@@ -1,14 +1,11 @@
 command_id: DA10.10.22E600
 test_cases:
 - expected_values:
+    PILOT_RAW_10_E600: 53
+  response: 18DAF1100562E60035B6
+- expected_values:
     PILOT_RAW_10_E600: 55
-  response: 18DAF1100562E600379E
+  response: 18DAF1100562E60037FB
 - expected_values:
     PILOT_RAW_10_E600: 56
-  response: 18DAF1100562E6003822
-- expected_values:
-    PILOT_RAW_10_E600: 56
-  response: 18DAF1100562E6003827
-- expected_values:
-    PILOT_RAW_10_E600: 56
-  response: 18DAF1100562E600383F
+  response: 18DAF1100562E6003805
