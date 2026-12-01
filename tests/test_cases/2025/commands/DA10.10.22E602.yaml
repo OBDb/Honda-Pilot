@@ -1,0 +1,14 @@
+command_id: DA10.10.22E602
+test_cases:
+- expected_values:
+    PILOT_RAW_10_E602: 10
+  response: 18DAF1100662E6020A8400
+- expected_values:
+    PILOT_RAW_10_E602: 10
+  response: 18DAF1100662E6020A9C00
+- expected_values:
+    PILOT_RAW_10_E602: 10
+  response: 18DAF1100662E6020ABC00
+- expected_values:
+    PILOT_RAW_10_E602: 22
+  response: 18DAF1100662E602167700
