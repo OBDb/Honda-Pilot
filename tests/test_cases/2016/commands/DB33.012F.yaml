@@ -1,0 +1,29 @@
+command_id: DB33.012F
+test_cases:
+- expected_values:
+    FLI: 14.11765
+  response: 18DAF10E03412F24
+- expected_values:
+    FLI: 16.86275
+  response: 18DAF10E03412F2B
+- expected_values:
+    FLI: 25.09804
+  response: 18DAF10E03412F40
+- expected_values:
+    FLI: 25.4902
+  response: 18DAF10E03412F41
+- expected_values:
+    FLI: 26.27451
+  response: 18DAF10E03412F43
+- expected_values:
+    FLI: 29.41176
+  response: 18DAF10E03412F4B
+- expected_values:
+    FLI: 31.37255
+  response: 18DAF10E03412F50
+- expected_values:
+    FLI: 31.76471
+  response: 18DAF10E03412F51
+- expected_values:
+    FLI: 38.43137
+  response: 18DAF10E03412F62

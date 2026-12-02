@@ -1,0 +1,32 @@
+command_id: DB33.0144
+test_cases:
+- expected_values:
+    EQ_RAT: 0.92249
+  response: 18DAF10E0441447614
+- expected_values:
+    EQ_RAT: 0.96552
+  response: 18DAF10E0441447B96
+- expected_values:
+    EQ_RAT: 0.9805
+  response: 18DAF10E0441447D81
+- expected_values:
+    EQ_RAT: 0.98813
+  response: 18DAF10E0441447E7B
+- expected_values:
+    EQ_RAT: 1.01208
+  response: 18DAF10E044144818C
+- expected_values:
+    EQ_RAT: 1.01212
+  response: 18DAF10E044144818D
+- expected_values:
+    EQ_RAT: 1.01218
+  response: 18DAF10E044144818F
+- expected_values:
+    EQ_RAT: 1.01282
+  response: 18DAF10E04414481A4
+- expected_values:
+    EQ_RAT: 1.01587
+  response: 18DAF10E0441448208
+- expected_values:
+    EQ_RAT: 1.99
+  response: 18DAF10E044144FFFF
