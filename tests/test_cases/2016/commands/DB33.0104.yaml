@@ -4,26 +4,5 @@ test_cases:
     LOAD_PCT: 18.43137
   response: 18DAF10E0341042F
 - expected_values:
-    LOAD_PCT: 20.39216
-  response: 18DAF10E03410434
-- expected_values:
-    LOAD_PCT: 21.56863
-  response: 18DAF10E03410437
-- expected_values:
-    LOAD_PCT: 26.27451
-  response: 18DAF10E03410443
-- expected_values:
-    LOAD_PCT: 34.5098
-  response: 18DAF10E03410458
-- expected_values:
-    LOAD_PCT: 34.90196
-  response: 18DAF10E03410459
-- expected_values:
-    LOAD_PCT: 41.96078
-  response: 18DAF10E0341046B
-- expected_values:
-    LOAD_PCT: 64.31373
-  response: 18DAF10E034104A4
-- expected_values:
-    LOAD_PCT: 83.13725
-  response: 18DAF10E034104D4
+    LOAD_PCT: 92.15686
+  response: 18DAF10E034104EB

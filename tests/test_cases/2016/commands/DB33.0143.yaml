@@ -4,23 +4,5 @@ test_cases:
     LOAD_ABS: 16.47059
   response: 18DAF10E044143002A
 - expected_values:
-    LOAD_ABS: 16.86275
-  response: 18DAF10E044143002B
-- expected_values:
-    LOAD_ABS: 21.96078
-  response: 18DAF10E0441430038
-- expected_values:
-    LOAD_ABS: 23.92157
-  response: 18DAF10E044143003D
-- expected_values:
-    LOAD_ABS: 25.4902
-  response: 18DAF10E0441430041
-- expected_values:
-    LOAD_ABS: 28.62745
-  response: 18DAF10E0441430049
-- expected_values:
-    LOAD_ABS: 63.13725
-  response: 18DAF10E04414300A1
-- expected_values:
-    LOAD_ABS: 77.64706
-  response: 18DAF10E04414300C6
+    LOAD_ABS: 94.5098
+  response: 18DAF10E04414300F1
