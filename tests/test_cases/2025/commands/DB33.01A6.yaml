@@ -4,5 +4,11 @@ test_cases:
     ODO: 7869.2
   response: 18DAF1100641A600013364
 - expected_values:
+    ODO: 19918.7
+  response: 18DAF1100641A600030A13
+- expected_values:
+    ODO: 19919
+  response: 18DAF1100641A600030A16
+- expected_values:
     ODO: 34419.2
   response: 18DAF1100641A600054080
