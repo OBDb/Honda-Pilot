@@ -1,0 +1,32 @@
+command_id: DA10.10.22E602
+test_cases:
+- expected_values:
+    PILOT_RAW_10_E602: 14
+  response: 18DAF1100662E6020E5700
+- expected_values:
+    PILOT_RAW_10_E602: 14
+  response: 18DAF1100662E6020E8F00
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020F0000
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020F0500
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020F2200
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020F4A00
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020F9B00
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020FB500
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020FDA00
+- expected_values:
+    PILOT_RAW_10_E602: 15
+  response: 18DAF1100662E6020FF000
