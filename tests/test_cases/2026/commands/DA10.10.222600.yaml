@@ -1,0 +1,7 @@
+command_id: DA10.10.222600
+test_cases:
+- expected_values:
+    PILOT_RAW_10_2600: 3
+  response: |-
+    18DAF110100D62260003262C
+    18DAF110210001EE0E800000
