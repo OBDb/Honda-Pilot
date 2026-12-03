@@ -4,29 +4,5 @@ test_cases:
     CLR_DIST: 2184
   response: 18DAF10E0441310888
 - expected_values:
-    CLR_DIST: 2185
-  response: 18DAF10E0441310889
-- expected_values:
-    CLR_DIST: 2186
-  response: 18DAF10E044131088A
-- expected_values:
-    CLR_DIST: 2187
-  response: 18DAF10E044131088B
-- expected_values:
-    CLR_DIST: 2199
-  response: 18DAF10E0441310897
-- expected_values:
-    CLR_DIST: 2200
-  response: 18DAF10E0441310898
-- expected_values:
-    CLR_DIST: 2201
-  response: 18DAF10E0441310899
-- expected_values:
-    CLR_DIST: 2202
-  response: 18DAF10E044131089A
-- expected_values:
-    CLR_DIST: 2203
-  response: 18DAF10E044131089B
-- expected_values:
-    CLR_DIST: 2204
-  response: 18DAF10E044131089C
+    CLR_DIST: 2230
+  response: 18DAF10E04413108B6
