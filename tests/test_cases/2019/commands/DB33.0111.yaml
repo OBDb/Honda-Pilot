@@ -4,5 +4,5 @@ test_cases:
     TP: 13.33333
   response: 18DAF10E03411122
 - expected_values:
-    TP: 59.60784
-  response: 18DAF10E03411198
+    TP: 68.23529
+  response: 18DAF10E034111AE
