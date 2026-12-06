@@ -10,5 +10,5 @@ test_cases:
     CLR_DIST: 3584
   response: 18DAF10E0441310E00
 - expected_values:
-    CLR_DIST: 8936
-  response: 18DAF10E04413122E8
+    CLR_DIST: 8985
+  response: 18DAF10E0441312319
