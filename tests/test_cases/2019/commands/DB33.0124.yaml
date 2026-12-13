@@ -18,8 +18,8 @@ test_cases:
   response: 18DAF10E06412473FF37FE
 - expected_values:
     LAMBDA11_VOLT: 0.91406
-    O2S11_VOLT: 1.74597
-  response: 18DAF10E064124750037DF
+    O2S11_VOLT: 1.73694
+  response: 18DAF10E06412475003795
 - expected_values:
     LAMBDA11_VOLT: 1.17545
     O2S11_VOLT: 2.24988
