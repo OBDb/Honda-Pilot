@@ -4,5 +4,5 @@ test_cases:
     LOAD_ABS: 11.76471
   response: 18DAF110044143001E
 - expected_values:
-    LOAD_ABS: 75.68627
-  response: 18DAF11004414300C1
+    LOAD_ABS: 83.92157
+  response: 18DAF11004414300D6
